@@ -23,4 +23,4 @@ In Jupyter, select the Python kernel for the environment where you installed the
 
 ## Project report
 
-The English report describes the data, methods, findings, and limitations. Its appendix gives the estimated shortfall for each of the 92 markets that imported milled rice from Vietnam in 2024. [Read the report (PDF)](Report_EN.pdf).
+The English report describes the data, methods, findings, and limitations. Its appendix gives the estimated shortfall for each of the 92 markets that imported milled rice from Vietnam in 2024. [Read the report (PDF)](N23DCCN011.pdf).
